@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Menu - True Kitchen PH</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 🔐 LOGIN CHECK -->
+    <script>
+        let user = localStorage.getItem("loggedInUser");
+        if (!user) {
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="left-nav">
+        <a href="javascript:void(0);" onclick="logout()"></a>
+        <a href="home.html"> Back To Home</a>
+        <img src="Picture1.jpg" class="nav-logo">
+    </div>
+
+    <div class="nav-links">
+        
+        <a href="menu.html" class="active">MENU</a>
+         <a href="cart.html">Go to Cart</a>
+    </div>
+</div>
+
+<!-- MENU SECTION -->
+<div class="menu-section">
+
+    <h1 class="menu-title">Our Menu</h1>
+
+    <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Picture2.jpg">
+            <h3>Grilled Chicken</h3>
+            <p>Juicy grilled chicken with special sauce</p>
+            <span>₱199</span>
+          <button onclick="addToCart('Grilled Chicken', 199)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="images/food2.jpg">
+            <h3>Pasta Carbonara</h3>
+            <p>Creamy pasta with bacon and cheese</p>
+            <span>₱179</span>
+            <button onclick="addToCart('Pasta Carbonara', 179)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="images/food3.jpg">
+            <h3>Burger Deluxe</h3>
+            <p>Beef burger with fresh veggies</p>
+            <span>₱149</span>
+           <button onclick="addToCart('Burger Deluxe', 149)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
